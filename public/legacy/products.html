@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>HealthyLife Lebanon – Products</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"/>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"/>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-success py-3 shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-4" href="index.html">
+      <i class="bi bi-heart-pulse-fill me-2"></i>HealthyLife Lebanon
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto gap-2">
+        <li class="nav-item"><a class="nav-link fw-semibold" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="services.html">Services</a></li>
+        <li class="nav-item"><a class="nav-link active fw-semibold" href="products.html">Products</a></li>
+        <li class="nav-item"><a class="nav-link fw-semibold" href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Page Hero -->
+<section class="bg-success bg-gradient text-white py-5">
+  <div class="container py-4 text-center">
+    <span class="badge bg-white text-success fs-6 mb-3 px-3 py-2 rounded-pill">🛒 Our Store</span>
+    <h1 class="display-4 fw-bold">Wellness Products</h1>
+    <p class="lead opacity-75 mb-0">Science-backed supplements, gear and nutrition essentials — delivered across Lebanon.</p>
+  </div>
+</section>
+
+<!-- Filter Bar -->
+<section class="bg-light border-bottom py-3">
+  <div class="container">
+    <div class="d-flex flex-wrap align-items-center gap-2">
+      <span class="fw-semibold text-muted me-2"><i class="bi bi-funnel me-1"></i>Filter:</span>
+      <button class="btn btn-success btn-sm rounded-pill px-3 active">All</button>
+      <button class="btn btn-outline-success btn-sm rounded-pill px-3">Supplements</button>
+      <button class="btn btn-outline-success btn-sm rounded-pill px-3">Nutrition</button>
+      <button class="btn btn-outline-success btn-sm rounded-pill px-3">Fitness Gear</button>
+      <button class="btn btn-outline-success btn-sm rounded-pill px-3">Wellness</button>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <label class="text-muted small fw-semibold">Sort by:</label>
+        <select class="form-select form-select-sm w-auto rounded-pill border-success">
+          <option>Popularity</option>
+          <option>Price: Low to High</option>
+          <option>Price: High to Low</option>
+          <option>Newest</option>
+        </select>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Products Grid -->
+<section class="py-5 bg-white">
+  <div class="container py-3">
+
+    <!-- Section: Supplements -->
+    <div class="d-flex align-items-center mb-4">
+      <h4 class="fw-bold mb-0 me-3"><i class="bi bi-capsule-pill text-success me-2"></i>Supplements</h4>
+      <hr class="flex-grow-1 border-success opacity-25"/>
+    </div>
+
+    <div class="row g-4 mb-5">
+
+      <!-- Product 1 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1593095948071-474c5cc2989d?w=600&q=80"
+                 class="card-img-top" alt="Whey Protein" style="height:200px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-success">Best Seller</span>
+            <span class="position-absolute top-0 end-0 m-2 badge bg-warning text-dark">–15%</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success-subtle text-success mb-2 w-fit">Supplements</span>
+            <h6 class="fw-bold mb-1">Whey Protein Isolate</h6>
+            <p class="text-muted small mb-2">25g pure protein per serving. Unflavoured & Vanilla. Ideal post-workout recovery for Lebanese gym-goers.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(312 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>No added sugar</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Gluten-free certified</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>30 servings per bag</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div>
+                  <span class="text-decoration-line-through text-muted small me-1">$38</span>
+                  <span class="fw-bold fs-5 text-success">$32</span>
+                </div>
+                <span class="badge bg-light text-muted border">500g bag</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-success rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-success rounded-pill btn-sm" data-bs-toggle="modal" data-bs-target="#productModal1">
+                  View Details
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1628771065518-0d82f1938462?w=600&q=80"
+                 class="card-img-top" alt="Omega-3" style="height:200px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-info text-white">New</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success-subtle text-success mb-2">Supplements</span>
+            <h6 class="fw-bold mb-1">Omega-3 Fish Oil 1000mg</h6>
+            <p class="text-muted small mb-2">High-potency EPA & DHA formula. Supports heart health, brain function and reduces inflammation.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★☆</span>
+              <span class="text-muted small">(198 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>90 softgels per bottle</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Mercury tested</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>No fishy aftertaste</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$18</span>
+                <span class="badge bg-light text-muted border">90 softgels</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-success rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-success rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://storage-cdn-01.myecomz.com/assets/zigzag-beauty-and-skincare/Product/432e2e9daede41e3a6054b7ff6b6eb8a-Optimal.jpg"
+                 class="card-img-top" alt="Multivitamin" style="height:200px;object-fit:cover;">
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success-subtle text-success mb-2">Supplements</span>
+            <h6 class="fw-bold mb-1">Daily Multivitamin Complex</h6>
+            <p class="text-muted small mb-2">22 essential vitamins and minerals for daily wellbeing. Specially formulated for the Lebanese Mediterranean lifestyle.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(441 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Vitamin D3 + K2 included</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Vegan capsules</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>60 capsules / 2 months</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$22</span>
+                <span class="badge bg-light text-muted border">60 capsules</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-success rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-success rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1599045118108-bf9954418b76?w=600&q=80"
+                 class="card-img-top" alt="Magnesium" style="height:200px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-danger">Low Stock</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-success-subtle text-success mb-2">Supplements</span>
+            <h6 class="fw-bold mb-1">Magnesium Glycinate 400mg</h6>
+            <p class="text-muted small mb-2">High-absorption magnesium for deep sleep, muscle recovery and stress relief. Ideal for busy lifestyles.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(289 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Gentle on digestion</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Non-laxative form</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>120 tablets</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$26</span>
+                <span class="badge bg-danger-subtle text-danger border">Only 8 left</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-success rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-success rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Section: Nutrition -->
+    <div class="d-flex align-items-center mb-4">
+      <h4 class="fw-bold mb-0 me-3"><i class="bi bi-egg-fried text-warning me-2"></i>Nutrition</h4>
+      <hr class="flex-grow-1 border-warning opacity-25"/>
+    </div>
+
+    <div class="row g-4 mb-5">
+
+      <!-- Product 5 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80"
+                 class="card-img-top" alt="Meal Plan Box" style="height:200px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-success">Best Seller</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Nutrition</span>
+            <h6 class="fw-bold mb-1">7-Day Lebanese Meal Plan Box</h6>
+            <p class="text-muted small mb-2">Curated weekly meal kit with pre-portioned Lebanese ingredients — tabbouleh, mujaddara, grilled chicken shawarma and more.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(527 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Free delivery in Beirut</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Calorie-counted meals</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Dietitian-designed</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$65 <span class="text-muted small fw-normal">/week</span></span>
+                <span class="badge bg-light text-muted border">Weekly box</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-warning rounded-pill btn-sm fw-semibold text-dark">
+                  <i class="bi bi-cart-plus me-1"></i>Subscribe
+                </button>
+                <button class="btn btn-outline-warning rounded-pill btn-sm text-dark">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600&q=80"
+                 class="card-img-top" alt="Protein Bars" style="height:200px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-warning text-dark">–10%</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Nutrition</span>
+            <h6 class="fw-bold mb-1">Protein Bars – Zaatar & Date</h6>
+            <p class="text-muted small mb-2">Made with Lebanese zaatar and Medjool dates. 18g protein, no artificial sweeteners — a guilt-free local snack.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★☆</span>
+              <span class="text-muted small">(173 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Made in Lebanon</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>No palm oil</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Box of 12 bars</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div>
+                  <span class="text-decoration-line-through text-muted small me-1">$20</span>
+                  <span class="fw-bold fs-5 text-success">$18</span>
+                </div>
+                <span class="badge bg-light text-muted border">12 bars</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-warning rounded-pill btn-sm fw-semibold text-dark">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-warning rounded-pill btn-sm text-dark">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1610348725531-843dff563e2c?w=600&q=80"
+                 class="card-img-top" alt="Green Smoothie Mix" style="height:200px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-info text-white">New</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Nutrition</span>
+            <h6 class="fw-bold mb-1">Green Superfoods Powder</h6>
+            <p class="text-muted small mb-2">Spirulina, moringa and wheatgrass blend. Add to smoothies or water for a daily greens boost — easy and tasty.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★☆</span>
+              <span class="text-muted small">(94 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>100% plant-based</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>30 servings</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>No artificial flavors</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$29</span>
+                <span class="badge bg-light text-muted border">250g tin</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-warning rounded-pill btn-sm fw-semibold text-dark">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-warning rounded-pill btn-sm text-dark">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1600718374662-0483d2b9da44?w=600&q=80"
+                 class="card-img-top" alt="Collagen Powder" style="height:200px;object-fit:cover;">
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-warning-subtle text-warning-emphasis mb-2">Nutrition</span>
+            <h6 class="fw-bold mb-1">Collagen Peptides Powder</h6>
+            <p class="text-muted small mb-2">Hydrolysed collagen types I & III for skin elasticity, joint support and hair strength. Unflavoured — mixes in any drink.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(360 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>10g collagen per scoop</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Grass-fed bovine</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Dissolves instantly</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$34</span>
+                <span class="badge bg-light text-muted border">300g bag</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-warning rounded-pill btn-sm fw-semibold text-dark">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-warning rounded-pill btn-sm text-dark">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Section: Fitness Gear -->
+    <div class="d-flex align-items-center mb-4">
+      <h4 class="fw-bold mb-0 me-3"><i class="bi bi-bicycle text-primary me-2"></i>Fitness Gear</h4>
+      <hr class="flex-grow-1 border-primary opacity-25"/>
+    </div>
+
+    <div class="row g-4 mb-5">
+
+      <!-- Product 9 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=600&q=80"
+                 class="card-img-top" alt="Yoga Mat" style="height:220px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-success">Best Seller</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-primary-subtle text-primary mb-2">Fitness Gear</span>
+            <h6 class="fw-bold mb-1">Premium Non-Slip Yoga Mat</h6>
+            <p class="text-muted small mb-2">6mm thick eco-TPE mat with alignment lines. Perfect for yoga, pilates and stretching — at home or at our partner studios in Beirut.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(622 reviews)</span>
+            </div>
+            <div class="row g-2 small text-muted mb-3">
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>183 × 61 cm</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>Carrying strap</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>Eco-friendly TPE</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>4 colors</div>
+            </div>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$45</span>
+                <div class="d-flex gap-1">
+                  <span class="badge rounded-circle bg-success p-2">&nbsp;</span>
+                  <span class="badge rounded-circle bg-primary p-2">&nbsp;</span>
+                  <span class="badge rounded-circle bg-danger p-2">&nbsp;</span>
+                  <span class="badge rounded-circle bg-dark p-2">&nbsp;</span>
+                </div>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-primary rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-primary rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 10 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600&q=80"
+                 class="card-img-top" alt="Resistance Bands" style="height:220px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-warning text-dark">–20%</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-primary-subtle text-primary mb-2">Fitness Gear</span>
+            <h6 class="fw-bold mb-1">Resistance Bands Set (5 Levels)</h6>
+            <p class="text-muted small mb-2">5 latex-free resistance bands from extra-light to extra-heavy. Compact for home workouts — perfect for Lebanon's apartment living.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★☆</span>
+              <span class="text-muted small">(415 reviews)</span>
+            </div>
+            <div class="row g-2 small text-muted mb-3">
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>Latex-free material</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>Carry bag included</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>5 resistance levels</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>Exercise guide</div>
+            </div>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <div>
+                  <span class="text-decoration-line-through text-muted small me-1">$35</span>
+                  <span class="fw-bold fs-5 text-success">$28</span>
+                </div>
+                <span class="badge bg-light text-muted border">Set of 5</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-primary rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-primary rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 11 -->
+      <div class="col-sm-6 col-lg-4">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://beverageuniverse.com/media/catalog/product/cache/d6b24e0b635c0897113a74c0029895da/g/l/glaceau-smart-water-oxiv-smwat1l-thumb-2.jpg"
+                 class="card-img-top" alt="Smart Water Bottle" style="height:220px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-info text-white">New</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-primary-subtle text-primary mb-2">Fitness Gear</span>
+            <h6 class="fw-bold mb-1">Smart Hydration Bottle 1L</h6>
+            <p class="text-muted small mb-2">Time-marker water bottle to keep you hydrated all day. BPA-free, wide-mouth for ice cubes — essential for Beirut's summer heat.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(738 reviews)</span>
+            </div>
+            <div class="row g-2 small text-muted mb-3">
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>BPA-free Tritan</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>1000ml capacity</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>Time markers</div>
+              <div class="col-6"><i class="bi bi-check-circle-fill text-success me-1"></i>Leak-proof lid</div>
+            </div>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$19</span>
+                <span class="badge bg-light text-muted border">1 Litre</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-primary rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-primary rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Section: Wellness -->
+    <div class="d-flex align-items-center mb-4">
+      <h4 class="fw-bold mb-0 me-3"><i class="bi bi-moon-stars text-info me-2"></i>Wellness</h4>
+      <hr class="flex-grow-1 border-info opacity-25"/>
+    </div>
+
+    <div class="row g-4">
+
+      <!-- Product 12 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?w=600&q=80"
+                 class="card-img-top" alt="Aromatherapy" style="height:200px;object-fit:cover;">
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info-subtle text-info mb-2">Wellness</span>
+            <h6 class="fw-bold mb-1">Lebanese Cedar Essential Oil</h6>
+            <p class="text-muted small mb-2">Pure cedar oil distilled from Bsharri cedars. Promotes relaxation, deep sleep and mental clarity. 100% natural and local.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(187 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>100% pure extract</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Sustainably sourced</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>30ml amber bottle</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$24</span>
+                <span class="badge bg-light text-muted border">30ml</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-info text-white rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-info rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 13 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=600&q=80"
+                 class="card-img-top" alt="Sleep Mask" style="height:200px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-success">Best Seller</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info-subtle text-info mb-2">Wellness</span>
+            <h6 class="fw-bold mb-1">Silk Sleep Mask & Earplugs Set</h6>
+            <p class="text-muted small mb-2">Block out light and city noise for undisturbed sleep. Mulberry silk eye mask with memory foam earplugs — essential in Beirut.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★☆</span>
+              <span class="text-muted small">(254 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>100% mulberry silk</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Adjustable strap</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>10 pairs earplugs</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$16</span>
+                <span class="badge bg-light text-muted border">Set</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-info text-white rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-info rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 14 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1602192509154-0b900ee1f851?w=600&q=80"
+                 class="card-img-top" alt="Foam Roller" style="height:200px;object-fit:cover;">
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info-subtle text-info mb-2">Wellness</span>
+            <h6 class="fw-bold mb-1">Muscle Recovery Foam Roller</h6>
+            <p class="text-muted small mb-2">High-density EVA foam roller for myofascial release, sore muscle recovery and flexibility improvement post-workout.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(310 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>33cm × 15cm</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Grid texture surface</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Hollow-core design</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$30</span>
+                <span class="badge bg-light text-muted border">33cm</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-info text-white rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-info rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Product 15 -->
+      <div class="col-sm-6 col-lg-3">
+        <div class="card h-100 border-0 shadow-sm rounded-4 overflow-hidden">
+          <div class="position-relative">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80"
+                 class="card-img-top" alt="Mindfulness Journal" style="height:200px;object-fit:cover;">
+            <span class="position-absolute top-0 start-0 m-2 badge bg-info text-white">New</span>
+          </div>
+          <div class="card-body d-flex flex-column">
+            <span class="badge bg-info-subtle text-info mb-2">Wellness</span>
+            <h6 class="fw-bold mb-1">90-Day Mindfulness Journal</h6>
+            <p class="text-muted small mb-2">Guided daily prompts for gratitude, goal-setting and mental clarity. Designed for the Lebanese lifestyle — bilingual Arabic & English.</p>
+            <div class="d-flex align-items-center gap-1 mb-2">
+              <span class="text-warning small">★★★★★</span>
+              <span class="text-muted small">(148 reviews)</span>
+            </div>
+            <ul class="list-unstyled small text-muted mb-3">
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Arabic & English</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Hard cover, 200 pages</li>
+              <li><i class="bi bi-check-circle-fill text-success me-1"></i>Printed in Lebanon</li>
+            </ul>
+            <div class="mt-auto">
+              <div class="d-flex align-items-center justify-content-between mb-3">
+                <span class="fw-bold fs-5 text-success">$14</span>
+                <span class="badge bg-light text-muted border">200 pages</span>
+              </div>
+              <div class="d-grid gap-2">
+                <button class="btn btn-info text-white rounded-pill btn-sm fw-semibold">
+                  <i class="bi bi-cart-plus me-1"></i>Add to Cart
+                </button>
+                <button class="btn btn-outline-info rounded-pill btn-sm">View Details</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- Delivery & Trust Strip -->
+<section class="bg-light border-top border-bottom py-4">
+  <div class="container">
+    <div class="row text-center g-4">
+      <div class="col-6 col-md-3">
+        <i class="bi bi-truck fs-2 text-success mb-2 d-block"></i>
+        <div class="fw-semibold small">Free Delivery</div>
+        <div class="text-muted" style="font-size:.8rem">Orders over $50 in Beirut</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <i class="bi bi-shield-check fs-2 text-success mb-2 d-block"></i>
+        <div class="fw-semibold small">Authentic Products</div>
+        <div class="text-muted" style="font-size:.8rem">Quality verified by our team</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <i class="bi bi-arrow-counterclockwise fs-2 text-success mb-2 d-block"></i>
+        <div class="fw-semibold small">30-Day Returns</div>
+        <div class="text-muted" style="font-size:.8rem">Hassle-free return policy</div>
+      </div>
+      <div class="col-6 col-md-3">
+        <i class="bi bi-headset fs-2 text-success mb-2 d-block"></i>
+        <div class="fw-semibold small">Lebanon Support</div>
+        <div class="text-muted" style="font-size:.8rem">WhatsApp & call 24/7</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-5 bg-success text-white text-center">
+  <div class="container py-4">
+    <h2 class="display-5 fw-bold mb-3">Member Discount: Save 20% on Every Order</h2>
+    <p class="lead mb-4 opacity-75">Join HealthyLife Lebanon and unlock exclusive pricing on all wellness products — delivered across all 6 governorates.</p>
+    <a href="contact.html" class="btn btn-warning btn-lg fw-bold px-5 shadow">Join Free Today</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white py-4">
+  <div class="container">
+    <div class="row g-4 py-3">
+      <div class="col-md-4">
+        <h5 class="fw-bold"><i class="bi bi-heart-pulse-fill text-success me-2"></i>HealthyLife Lebanon</h5>
+        <p class="text-white-50 small">Empowering Lebanese to live healthier lives since 2022. Proudly built in Lebanon 🇱🇧</p>
+        <p class="text-white-50 small mb-0"><i class="bi bi-geo-alt me-1"></i>Hamra Street, Beirut, Lebanon</p>
+      </div>
+      <div class="col-md-4">
+        <h6 class="fw-bold">Quick Links</h6>
+        <ul class="list-unstyled">
+          <li><a href="index.html" class="text-white-50 text-decoration-none small">Home</a></li>
+          <li><a href="about.html" class="text-white-50 text-decoration-none small">About Us</a></li>
+          <li><a href="services.html" class="text-white-50 text-decoration-none small">Services</a></li>
+          <li><a href="products.html" class="text-white-50 text-decoration-none small">Products</a></li>
+          <li><a href="contact.html" class="text-white-50 text-decoration-none small">Contact</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="fw-bold">Follow Us</h6>
+        <div class="d-flex gap-3">
+          <a href="#" class="text-white-50 fs-5"><i class="bi bi-facebook"></i></a>
+          <a href="#" class="text-white-50 fs-5"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white-50 fs-5"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="text-white-50 fs-5"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+    <hr class="border-secondary"/>
+    <p class="text-white-50 small text-center mb-0">&copy; 2026 HealthyLife Lebanon. All rights reserved. | Commercial Register Beirut No. 2022-4871</p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
